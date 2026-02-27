@@ -1,0 +1,13 @@
+.ui-btn {
+  padding: 8px 15px;
+  border: none;
+  background-color: #2e7d32;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.ui-btn:hover {
+  background-color: #1b5e20;
+}

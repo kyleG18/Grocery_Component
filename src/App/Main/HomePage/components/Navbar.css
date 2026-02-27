@@ -1,0 +1,34 @@
+.navbar {
+  background-color: #2e7d32;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.search {
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: none;
+  width: 250px;
+}
+
+.cart {
+  position: relative;
+  cursor: pointer;
+}
+
+.badge {
+  background: #ffd54f;
+  padding: 3px 7px;
+  border-radius: 50%;
+  color: black;
+  font-size: 12px;
+  margin-left: 5px;
+}
